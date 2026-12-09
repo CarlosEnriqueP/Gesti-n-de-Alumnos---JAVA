@@ -1,0 +1,9 @@
+[ {
+  "nombre" : "carlos",
+  "edad" : 24,
+  "ciclo" : "2º DAM"
+}, {
+  "nombre" : "Adrian",
+  "edad" : 18,
+  "ciclo" : "1º DAW"
+} ]

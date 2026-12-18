@@ -19,9 +19,9 @@ public class Alumno {
     public int getEdad(){return this.edad;}
     public String getCiclo(){return this.ciclo;}
 
-    public void setNombre(String nombre){}
-    public void setEdad(int edad){}
-    public void setCiclo(String ciclo){}
+    public void setNombre(String nombre){this.nombre = nombre;}
+    public void setEdad(int edad){this.edad = edad;}
+    public void setCiclo(String ciclo){this.ciclo = ciclo;}
 
     @Override
     public String toString() {

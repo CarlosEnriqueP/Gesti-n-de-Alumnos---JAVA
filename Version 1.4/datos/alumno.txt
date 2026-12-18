@@ -1,2 +1,6 @@
-null;0;null
-null;0;null
+Mario;21;DAM
+Laura;23;DAW
+Elena;19;DAM
+Pablo;25;ASIR
+carlos;24;DAM
+Adrian;18;DAW
